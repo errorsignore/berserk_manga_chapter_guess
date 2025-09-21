@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guess the Chapter — Web</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Guess the Chapter</h1>
+
+      <div id="setup">
+        <label>Enter manga name</label>
+        <input id="manga-name" placeholder="e.g. Berserk" />
+        <button id="search-btn">Search</button>
+        <div id="search-results"></div>
+      </div>
+
+      <div id="game" class="hidden">
+        <div class="row">
+          <div id="score">Score: 0</div>
+          <div id="game-status"></div>
+        </div>
+
+        <div id="image-wrap">
+          <img id="manga-image" src="" alt="manga page" />
+        </div>
+
+        <div class="controls">
+          <input id="guess-input" placeholder="Type chapter (e.g. 123)" />
+          <button id="check-btn">Check Guess</button>
+          <button id="next-btn" disabled>Next</button>
+        </div>
+
+        <div id="feedback"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
